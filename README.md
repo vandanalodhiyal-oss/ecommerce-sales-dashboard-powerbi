@@ -19,8 +19,8 @@ An interactive, multi-page Power BI dashboard providing deep insights into Globa
 ### 5. Regional Sales
 ![Regional](Regional.png.jpeg)
 
-### 6. Coustomer Insights
-![Customer](Couustomer.png.jpeg)
+### 6. Customer Insights
+![Customer](Coustomer.png.jpeg)
 
 ---
 
